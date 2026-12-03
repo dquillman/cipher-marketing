@@ -1,7 +1,7 @@
 {
   "_meta": {
     "lastUpdatedBy": "pull-funnel",
-    "lastUpdatedAt": "2026-12-01T14:11:48.016Z",
+    "lastUpdatedAt": "2026-12-03T20:59:55.574Z",
     "schemaVersion": 1,
     "instructions": "This is the live state file for the CipherExam campaign site. Claude updates it from Claude Code conversations; HTML pages fetch and render it. Bump _meta.lastUpdatedAt on every edit."
   },
@@ -54,13 +54,13 @@
       }
     },
     "funnel": {
-      "asOf": "2026-12-01T14:11:48.016Z",
+      "asOf": "2026-12-03T20:59:55.574Z",
       "windowDays": 30,
       "source": "GA4 property 528695114 (production hostnames only) + graded post impressions",
       "instructions": "Filled automatically by scripts/pull-funnel.mjs — do not hand-edit. impressions come from graded posts in campaign/posts (GA4 cannot see a LinkedIn impression); the other four arrows are GA4 unique users, scoped to cipherexam.com/www.cipherexam.com. perCluster is keyed on the session landing page, so it means \"began on this LP\", not \"bought this exam\".",
       "aggregate": {
         "impressions": 0,
-        "lpVisits": 55,
+        "lpVisits": 51,
         "signups": 3,
         "examPicked": 1,
         "activated": 0
@@ -68,14 +68,14 @@
       "perCluster": {
         "PMP": {
           "impressions": 0,
-          "lpVisits": 27,
+          "lpVisits": 25,
           "signups": 0,
           "examPicked": 0,
           "activated": 0
         },
         "Security+": {
           "impressions": 0,
-          "lpVisits": 28,
+          "lpVisits": 26,
           "signups": 0,
           "examPicked": 0,
           "activated": 0
@@ -648,6 +648,10 @@
     {
       "date": "2026-11-01",
       "entry": "Competitor intel refreshed (monthly automated run). Thin research pass (2 web checks + stored record). Written to Firestore competitor_intel/* and read back (generated_at 2026-11-01T15:12:53.908Z). Mindirus dropped below the line (4 months unopened). Funnel: 77 LP visits, 0 signups."
+    },
+    {
+      "date": "2026-12-01",
+      "entry": "Competitor intel refreshed (monthly automated run). Written to Firestore competitor_intel/* and read back (generated_at 2026-12-01T15:14:08.930Z, content matches). competitors.json updated and mirrored to campaign/competitors. Found: Pocket Prep AI Tutor; Security+ SY0-801 live. 60-day guarantee not found on /lp/security-plus or /lp/pmp; Pocket Prep compare page lists SY0-701 only. SHRM-CP revisit date 2026-11-30 passed. This entry is local only and does not show on the dashboard."
     }
   ],
   "boardPriorities": {
