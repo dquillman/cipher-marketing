@@ -2606,6 +2606,67 @@
         "sub": "A full review, in one page",
         "cta": "Read it"
       }
+    },
+    {
+      "id": "li-test-2026-12-07",
+      "scheduled": null,
+      "scheduledTime": null,
+      "scheduledTimeLocal": null,
+      "channel": "linkedin",
+      "channelAccount": "personal",
+      "track": "test",
+      "status": "draft",
+      "examFocus": "PMP",
+      "hook": "scenario-question",
+      "video": null,
+      "videoFormat": "1:1",
+      "videoTheme": null,
+      "imageUrl": "/assets/post-cards/li-test-2026-12-07.png?v=a638ab8d",
+      "canvaDesignId": null,
+      "copy": "Your sponsor asks for one more feature. You're halfway through execution.\n\nWhat do you do first?\n\nA) Add it. The sponsor pays for the project.\nB) Analyze the impact on scope, schedule and cost.\nC) Submit a change request.\nD) Say no. The scope is baselined.\n\nC is the trap. It sounds like the process answer.\n\nBut you can't write a useful change request until you know what the change costs. So B comes first. Then C.\n\nA lot of PMP questions work this way. Two answers are right. Only one is right first.\n\nI built CipherExam to teach that order, not just the letter. 14-day free trial, no credit card:\nhttps://cipherexam.com/lp/pmp?utm_source=linkedin&utm_medium=social&utm_campaign=pmp_judgment_2026&utm_content=test-1207\n\n#PMP #ProjectManagement",
+      "cta": "https://cipherexam.com/lp/pmp?utm_source=linkedin&utm_medium=social&utm_campaign=pmp_judgment_2026&utm_content=test-1207",
+      "postedAt": null,
+      "postUrl": null,
+      "metrics": null,
+      "grade": null,
+      "gradeNotes": null,
+      "recommendations": null,
+      "humanizerTellsStripped": 0,
+      "predictedGrade": null,
+      "predictionNote": null,
+      "producedBy": "claude-test-2026-12-07",
+      "planNote": "TEST POST requested by Dave 2026-12-07. Draft only. Not scheduled. Do not publish without Dave's yes.",
+      "cardLook": "markedUp",
+      "card": {
+        "look": "markedUp",
+        "eyebrow": "PMP · INTEGRATION",
+        "meta": "CIPHEREXAM",
+        "headline": "Two answers are right.\nOnly one is right first.",
+        "support": "Analyze the impact before you ask for the change.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Add it. The sponsor pays."
+          },
+          {
+            "letter": "B",
+            "text": "Analyze impact on scope, schedule, cost."
+          },
+          {
+            "letter": "C",
+            "text": "Submit a change request."
+          },
+          {
+            "letter": "D",
+            "text": "Say no. Scope is baselined."
+          }
+        ],
+        "correctIndex": 1,
+        "marginNotes": [
+          "C is the trap: no impact data yet",
+          "Analyze first, then the change request"
+        ]
+      }
     }
   ],
   "benchmarks": {
