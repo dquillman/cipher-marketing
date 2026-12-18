@@ -29,7 +29,7 @@ A working professional (~30s–40s) with real project experience who's been told
 - **No competitor names** in creative
 - **No AI-rendered on-screen text, prices, logos, or numbers** — AI video models hallucinate text (locked lesson from the Veo playbook: `$CipherExam$`, "PMP cones"). ALL text, prices, brand chrome, and captions are added in post. Laptop screens in AI shots = abstract glowing dark-purple/blue card shapes only, never readable UI.
 - **Markus Kopko testimonial on PMI surfaces:** institutional credential only ("PMI AI Standards Core Team Member"), name removed — if used at all in this spot
-- Offer terms are exactly: free 7-day trial, no credit card required, cancel anytime — don't embellish
+- Offer terms are exactly: free 14-day trial, no credit card required, cancel anytime — don't embellish
 
 ## Locked concept (Stage 2 — Dave picked 2026-07-11)
 

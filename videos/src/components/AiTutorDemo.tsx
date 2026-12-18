@@ -374,7 +374,7 @@ export const AiTutorDemo: React.FC<{ variant?: ExamVariant }> = ({
               marginTop: 4,
             }}
           >
-            7-day free trial · cipherexam.com
+            14-day free trial · cipherexam.com
           </div>
         </div>
       </AbsoluteFill>

@@ -298,7 +298,7 @@ export const DomainWeights: React.FC<{ variant?: ExamVariant }> = ({
               fontWeight: 400,
             }}
           >
-            Learn how certification exams think. 7-day free trial.
+            Learn how certification exams think. 14-day free trial.
           </div>
         </div>
       </AbsoluteFill>

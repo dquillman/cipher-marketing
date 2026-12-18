@@ -208,7 +208,7 @@ export const LaunchTeaser: React.FC<{ variant?: ExamVariant }> = ({
               fontFamily: fontHeading,
             }}
           >
-            7 days free
+            14 days free
           </div>
           <div
             style={{

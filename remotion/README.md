@@ -116,7 +116,7 @@ npx remotion render src/index.ts CipherExamMotionAd out/custom.mp4 \
 | 0–3 s | Cost anchor | "[Exam] costs / $[price] / to sit." — big white number on slate |
 | 3–6 s | Reframe | "Most candidates fail." — large coral-red, lands hard |
 | 6–11 s | Product reveal | Mock Exam Lens explanation card + "Learn how the exam thinks." in brand gradient |
-| 11–17 s | End card | CipherExam wordmark + "Pass the first time." + cipherexam.com + "Free 7-day trial · No credit card" |
+| 11–17 s | End card | CipherExam wordmark + "Pass the first time." + cipherexam.com + "Free 14-day trial · No credit card" |
 
 Logo persists top-left throughout. No human-actor footage. No Veo quota burned. Renders in under a minute per variant.
 

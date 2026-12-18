@@ -81,7 +81,7 @@ export function buildFreshState(current, startDate, now = new Date()) {
       activationGate: 25,
       activationTarget4wk: 55,
       audience: "Experienced PMP candidates preparing for the July 2026 exam who struggle to choose the best or first action.",
-      offer: "7-day free trial, no credit card",
+      offer: "14-day free trial, no credit card",
       primaryCta: "Start Free Trial",
       primaryChannel: "LinkedIn",
       distributionChannel: "PMP communities",
@@ -162,7 +162,7 @@ export function buildFreshState(current, startDate, now = new Date()) {
 const POST_BLUEPRINTS = [
   {
     offset: 0, hook: "the-exam-changed", predictedGrade: "B",
-    copy: "The PMP exam changed on July 9, 2026.\n\nThe important shift is not a new list of terms to memorize. PMI increased Business Environment from 8% to 26% and added AI, sustainability, stakeholder engagement, value, and business impact to its scenarios.\n\nThat means more questions where several actions are reasonable and one is best for the outcome.\n\nBefore you buy another question bank, ask one question: does it teach you why the best answer wins under the updated exam outline?\n\nCipherExam's Exam Lens breaks down that judgment after every question.\n\nStart Free Trial — 7 days, no credit card.\n\n#PMP #ProjectManagement",
+    copy: "The PMP exam changed on July 9, 2026.\n\nThe important shift is not a new list of terms to memorize. PMI increased Business Environment from 8% to 26% and added AI, sustainability, stakeholder engagement, value, and business impact to its scenarios.\n\nThat means more questions where several actions are reasonable and one is best for the outcome.\n\nBefore you buy another question bank, ask one question: does it teach you why the best answer wins under the updated exam outline?\n\nCipherExam's Exam Lens breaks down that judgment after every question.\n\nStart Free Trial — 14 days, no credit card.\n\n#PMP #ProjectManagement",
   },
   {
     offset: 2, hook: "experience-trap", predictedGrade: "B",
@@ -178,7 +178,7 @@ const POST_BLUEPRINTS = [
   },
   {
     offset: 9, hook: "ai-is-context", predictedGrade: "B",
-    copy: "AI is now explicit in the updated PMP exam, but the test is not trying to turn project managers into machine-learning engineers.\n\nThe judgment question is more practical:\n\nWhen AI changes the work, what should the project leader assess, communicate, govern, and measure?\n\nThe weak answer usually jumps to the tool. The stronger answer starts with value, stakeholders, risk, data, and responsible adoption.\n\nThat is the pattern worth practicing.\n\nCipherExam explains why each plausible option ranks where it does, so new topics do not become a guessing game.\n\nStart Free Trial — 7 days, no credit card.\n\n#PMP #AI #ProjectManagement",
+    copy: "AI is now explicit in the updated PMP exam, but the test is not trying to turn project managers into machine-learning engineers.\n\nThe judgment question is more practical:\n\nWhen AI changes the work, what should the project leader assess, communicate, govern, and measure?\n\nThe weak answer usually jumps to the tool. The stronger answer starts with value, stakeholders, risk, data, and responsible adoption.\n\nThat is the pattern worth practicing.\n\nCipherExam explains why each plausible option ranks where it does, so new topics do not become a guessing game.\n\nStart Free Trial — 14 days, no credit card.\n\n#PMP #AI #ProjectManagement",
   },
   {
     offset: 11, hook: "score-is-not-readiness", predictedGrade: "A",
@@ -206,7 +206,7 @@ const POST_BLUEPRINTS = [
   },
   {
     offset: 25, hook: "founder-proof-loop", predictedGrade: "B",
-    copy: "The most useful signal from this campaign will not be impressions.\n\nIt will be whether a PMP candidate:\n- starts the trial,\n- selects the PMP exam,\n- completes at least 10 questions,\n- and returns the next day.\n\nThat sequence tells me the product created enough clarity to earn another study session.\n\nI am building CipherExam around that standard: explanations should change how you approach the next question, not merely tell you what you missed.\n\nIf you are preparing for the updated PMP exam, try the free diagnostic and tell me where the reasoning still feels unclear.\n\nStart Free Trial — 7 days, no credit card.\n\n#PMP #BuildInPublic #ProjectManagement",
+    copy: "The most useful signal from this campaign will not be impressions.\n\nIt will be whether a PMP candidate:\n- starts the trial,\n- selects the PMP exam,\n- completes at least 10 questions,\n- and returns the next day.\n\nThat sequence tells me the product created enough clarity to earn another study session.\n\nI am building CipherExam around that standard: explanations should change how you approach the next question, not merely tell you what you missed.\n\nIf you are preparing for the updated PMP exam, try the free diagnostic and tell me where the reasoning still feels unclear.\n\nStart Free Trial — 14 days, no credit card.\n\n#PMP #BuildInPublic #ProjectManagement",
   },
 ];
 

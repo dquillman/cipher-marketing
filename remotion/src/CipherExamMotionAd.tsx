@@ -445,7 +445,7 @@ const EndBeat: React.FC<{ outcomeLine: string; ctaUrl: string }> = ({
           marginTop: 4,
         }}
       >
-        Free 7-day trial · No credit card
+        Free 14-day trial · No credit card
       </div>
     </AbsoluteFill>
   );

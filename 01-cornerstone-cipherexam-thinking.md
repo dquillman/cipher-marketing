@@ -59,7 +59,7 @@ The first time someone tells me "the exam stopped feeling like a trick" — usua
 
 That's what certification exams actually test. And once you can see the frame, you can read the question the way the people who wrote it did.
 
-If any of this sounds like the prep loop you're stuck in, **[start a free 7-day trial](/pricing).** No credit card. Pick your exam, answer ten questions, and you'll see what I mean.
+If any of this sounds like the prep loop you're stuck in, **[start a free 14-day trial](/pricing).** No credit card. Pick your exam, answer ten questions, and you'll see what I mean.
 
 — Dave
 
@@ -67,7 +67,7 @@ If any of this sounds like the prep loop you're stuck in, **[start a free 7-day 
 
 ## CTA block (footer)
 
-> **Try CipherExam for 7 days, free.** No credit card. Cancel anytime.
+> **Try CipherExam for 14 days, free.** No credit card. Cancel anytime.
 > **[Start Free Trial →]**
 
 ---

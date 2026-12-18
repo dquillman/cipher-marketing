@@ -251,7 +251,7 @@ Every PMP question in CipherExam:
 - Surfaces your personal "thinking traps" (the patterns where you keep falling into Trap 1, 2, 3, or 4)
 - Builds toward a 180-question Full Mock with EMV math support — the same length and pacing as the actual PMP
 
-**Start your 7-day free trial. No credit card.**
+**Start your 14-day free trial. No credit card.**
 
 → **[cipherexam.com/lp/pmp](https://cipherexam.com/lp/pmp?utm_source=lead-magnet&utm_campaign=pmp-cheat-sheet&utm_content=cta)**
 

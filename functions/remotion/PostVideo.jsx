@@ -189,7 +189,7 @@ export const PostVideo = ({
             Start free at <span style={{ color: t.accent }}>cipherexam.com</span>
           </div>
           <div style={{ marginTop: 12, fontFamily: fontHeading, fontSize: 26, letterSpacing: 1, color: theme.fgMuted }}>
-            7-day free trial · no credit card required
+            14-day free trial · no credit card required
           </div>
         </div>
       </AbsoluteFill>

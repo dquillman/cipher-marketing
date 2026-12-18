@@ -377,7 +377,7 @@
           },
           {
             "dimension": "Pricing model",
-            "cipherExam": "$19/mo, 7-day trial, no card",
+            "cipherExam": "$19/mo, 14-day trial, no card",
             "pgmpSim": "One-time EUR 29/49/79 or EUR 9.99-29.99/mo",
             "edge": "context-dependent"
           },
@@ -389,7 +389,7 @@
           },
           {
             "dimension": "Free taste",
-            "cipherExam": "7-day trial + 20q/day",
+            "cipherExam": "14-day trial + 20q/day",
             "pgmpSim": "15-25 free questions, no signup",
             "edge": "PgMP-Sim (lower friction)"
           }
@@ -412,7 +412,7 @@
         "Simulator without a teacher — their pitch is 'judgment is built through repetition under realistic conditions.' True, but repetition without explanation is just expensive flashcards. CipherExam's metacognitive explanations + Exam Lens teach the *why* behind every answer. Repetition + reasoning beats repetition alone.",
         "No framework name — they call them 'scenario-based questions across 5 ECO domains.' We have Exam Lens — a single ownable brand term across every cert, with the Program Governance Lens specifically for PgMP. Frameworks beat features in cert-prep marketing.",
         "Pilot-tester quote is not a sat-and-passed quote — Tamisha praises the question quality, not her pass result. A real 'I sat the PgMP and passed because of this' testimonial would be 10x stronger. Gap we can fill faster with our active tester program if we collect pass-result quotes.",
-        "Pricing-clock gimmick is novel but creates ambiguity — 'access clock starts on your first full exam' is clever but adds a mental tax. CipherExam's 7-day free trial, no card, $19/mo is dead simple by comparison. We can lean into 'no clock games' framing."
+        "Pricing-clock gimmick is novel but creates ambiguity — 'access clock starts on your first full exam' is clever but adds a mental tax. CipherExam's 14-day free trial, no card, $19/mo is dead simple by comparison. We can lean into 'no clock games' framing."
       ],
       "counterHooks": [
         "Judgment is the right pitch. Judgment without explanation is just expensive repetition.",
@@ -490,7 +490,7 @@
           "analyticsHints": "Not visible to WebFetch (subdomain is JS-only). Likely GA4 + a German-friendly alt like Plausible given GDPR positioning."
         },
         "gapsToAttack": [
-          "Zero public pricing on marketing site — CipherExam's '$19/mo, no card, 7-day free trial' on the homepage is a wedge. Buyers in cert-prep want price transparency.",
+          "Zero public pricing on marketing site — CipherExam's '$19/mo, no card, 14-day free trial' on the homepage is a wedge. Buyers in cert-prep want price transparency.",
           "Zero feature content indexable by Google on the simulator subdomain — CipherExam can outrank them on every PgMP product-comparison query just by having HTML.",
           "No sat-and-passed testimonials anywhere on the public site — only the pilot-tester quote in the ad. CipherExam's collected pass-result quotes (when we have them) will dominate.",
           "Product manager / program manager copy ambiguity — they're trying to be both. CipherExam can be sharper: 'built for program managers sitting the PgMP, not generalists.'",

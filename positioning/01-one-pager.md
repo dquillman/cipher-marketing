@@ -57,7 +57,7 @@ What we can honestly say right now:
 
 ### Time Delay (how fast they feel value) — ↓
 - **First session shows you something:** answer a few questions, see your weak domains and the reasoning immediately.
-- **7-day free trial, no credit card** — value before any commitment.
+- **14-day free trial, no credit card** — value before any commitment.
 - Free tier: **20 questions/day for the first 7 days** — a real taste, not a 5-question tease.
 
 ### Effort & Sacrifice (how hard / how much it costs) — ↓
@@ -67,7 +67,7 @@ What we can honestly say right now:
 - The tool does the diagnosis: it finds your weak spots *for* you. You don't have to guess what to study.
 
 ### The offer in one breath (read this to the prospect)
-> "$19 a month — less than the cost of re-sitting the PMP once — for an AI tutor that finds the exact weak spots that'll fail you, teaches you the reasoning PMI tests for, and tells you when you're actually ready. Free for 7 days, no credit card. Cancel anytime."
+> "$19 a month — less than the cost of re-sitting the PMP once — for an AI tutor that finds the exact weak spots that'll fail you, teaches you the reasoning PMI tests for, and tells you when you're actually ready. Free for 14 days, no credit card. Cancel anytime."
 
 ---
 
@@ -78,7 +78,7 @@ What we can honestly say right now:
 - PMP Full Mock: 180 questions / 230 min, includes earned-value math + matching items.
 - Bloom's classification, metacognitive explanations, Exam Lens (per-exam reasoning framework), thinking-traps detection, Readiness Report. All shipped.
 - Questions are **original, AI-generated against published exam objectives** — not scraped from copyrighted exams.
-- Pricing: Starter $0 · Pro $19/mo or $189/yr · 7-day free trial · no card · cancel anytime. Stripe.
+- Pricing: Starter $0 · Pro $19/mo or $189/yr · 14-day free trial · no card · cancel anytime. Stripe.
 
 **Do NOT claim:** a pass rate, "guaranteed pass," a lifetime deal, scarcity ("only 500 spots"), or that you personally sat the PMP.
 

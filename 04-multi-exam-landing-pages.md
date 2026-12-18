@@ -19,7 +19,7 @@
   - H1: cert-specific reasoning-frame headline
   - Subhead: cert-specific Decision Lens callout
   - Primary CTA: Start Free Trial (button)
-  - Microcopy under CTA: "Start your free 7-day trial. No credit card required."
+  - Microcopy under CTA: "Start your free 14-day trial. No credit card required."
 
 [ Problem section ]
   - 3-sentence statement of the specific failure mode for THIS cert's candidates
@@ -41,7 +41,7 @@
   - CTA below: "See more questions explained → Start Free Trial"
 
 [ Pricing card ]
-  - VERBATIM from /pricing — Starter $0 / Pro $19/mo (yearly saves 17%) / 7-day trial / no card
+  - VERBATIM from /pricing — Starter $0 / Pro $19/mo (yearly saves 17%) / 14-day trial / no card
   - Single CTA below: Start Free Trial
 
 [ FAQ ]
@@ -54,7 +54,7 @@
 
 [ Footer CTA ]
   - One more Start Free Trial button
-  - "7-day free trial. No credit card. Cancel anytime."
+  - "14-day free trial. No credit card. Cancel anytime."
 ```
 
 ---
@@ -62,7 +62,7 @@
 ## LP #1 — `/lp/pmp-practice`
 
 **Meta title:** PMP Practice with Exam Lens Explanations — CipherExam
-**Meta description:** Practice PMP questions explained through the Exam Lens. 180-question Full Mock with EMV math. 7-day free trial. No credit card.
+**Meta description:** Practice PMP questions explained through the Exam Lens. 180-question Full Mock with EMV math. 14-day free trial. No credit card.
 
 ### Hero
 
@@ -71,7 +71,7 @@
 > **Subhead:** Every CipherExam answer is explained through the Exam Lens — *what would PMI want you to do?* — plus the Bloom's-level reasoning behind the question. Memorizing the PMBOK isn't enough. Reading the question the way the test writers do is.
 >
 > **[Start Free Trial]**
-> *Start your free 7-day trial. No credit card required.*
+> *Start your free 14-day trial. No credit card required.*
 
 ### Problem section
 
@@ -122,7 +122,7 @@
 | Standard Explanations | Priority Support |
 | Community Exam Coverage | Full Exam Simulators |
 | Study Plan (Basic) | AI-Powered Study Plans |
-| — | **7-day free trial. Cancel anytime. No credit card required.** |
+| — | **14-day free trial. Cancel anytime. No credit card required.** |
 
 *Secure payments powered by Stripe.*
 
@@ -133,7 +133,7 @@
 - **Is this aligned to the current PMP exam (post-2021 update)?** Yes — the question library is built against PMI's current published exam objectives (People / Process / Business Environment).
 - **Do you cover EMV / earned-value math?** Yes, natively. EMV questions are interactive, not just text — the Full Mock supports the calculations.
 - **How many questions is the Full Mock?** 180 questions in 230 minutes — the same length as the actual PMP exam.
-- **Can I cancel anytime?** Yes. The 7-day trial never charges a card. Pro is month-to-month or yearly; cancel from your dashboard.
+- **Can I cancel anytime?** Yes. The 14-day trial never charges a card. Pro is month-to-month or yearly; cancel from your dashboard.
 - **Do you have CAPM coverage?** Not yet. PMP is fully live. We're adding adjacent PMI certifications based on user demand.
 
 ### Footer CTA
@@ -142,14 +142,14 @@
 >
 > **[Start Free Trial]**
 >
-> *7-day free trial. No credit card. Cancel anytime.*
+> *14-day free trial. No credit card. Cancel anytime.*
 
 ---
 
 ## LP #2 — `/lp/security-plus-practice`
 
 **Meta title:** CompTIA Security+ PBQ Simulator with CIA Triad Explanations — CipherExam
-**Meta description:** Native PBQ simulation for Security+ SY0-701. Every question explained through the CIA triad. 90-question Full Mock. 7-day free trial. No credit card.
+**Meta description:** Native PBQ simulation for Security+ SY0-701. Every question explained through the CIA triad. 90-question Full Mock. 14-day free trial. No credit card.
 
 ### Hero
 
@@ -158,7 +158,7 @@
 > **Subhead:** CipherExam runs CompTIA Security+ (SY0-701) Performance-Based Questions *natively* — drag-and-drop, network topology, and CLI items — and explains every answer through the CIA triad. Pass the simulator that matches the real exam.
 >
 > **[Start Free Trial]**
-> *Start your free 7-day trial. No credit card required.*
+> *Start your free 14-day trial. No credit card required.*
 
 ### Problem section
 
@@ -207,7 +207,7 @@
 - **Do PBQs actually work in the simulator?** Yes. Drag-and-drop, matching, and topology items are native. Not text-only approximations.
 - **How many questions is the Full Mock?** 90 questions in 90 minutes — the same as CompTIA's exam.
 - **Will this help me pass Network+ or other CompTIA certs next?** Network+ is fully live — same Bloom's classification and PBQ support, with the Exam Lens. CISSP is on the roadmap.
-- **Cancel anytime?** Yes. 7-day trial never charges a card.
+- **Cancel anytime?** Yes. 14-day trial never charges a card.
 
 ### Footer CTA
 
@@ -215,14 +215,14 @@
 >
 > **[Start Free Trial]**
 >
-> *7-day free trial. No credit card. Cancel anytime.*
+> *14-day free trial. No credit card. Cancel anytime.*
 
 ---
 
 ## LP #3 — `/lp/shrm-cp-practice`
 
 **Meta title:** SHRM-CP Practice with Competency Lens Explanations — CipherExam
-**Meta description:** SHRM-CP situational-judgment practice explained through the SHRM competency model. 134-question Full Mock at real exam pacing. 7-day free trial. No credit card.
+**Meta description:** SHRM-CP situational-judgment practice explained through the SHRM competency model. 134-question Full Mock at real exam pacing. 14-day free trial. No credit card.
 
 ### Hero
 
@@ -231,7 +231,7 @@
 > **Subhead:** Three of four answer choices will be defensible HR moves. The "right" one aligns with a specific SHRM behavioral competency. CipherExam names the competency on every explanation, so you train the reflex the exam actually grades.
 >
 > **[Start Free Trial]**
-> *Start your free 7-day trial. No credit card required.*
+> *Start your free 14-day trial. No credit card required.*
 
 ### Problem section
 
@@ -280,7 +280,7 @@
 - **Do you cover situational-judgment questions specifically?** Yes — they're the dominant format and every one is tagged with the competency being tested.
 - **How many questions is the Full Mock?** 134 questions in 220 minutes — the same as the actual exam.
 - **Do you also have SHRM-SCP?** Not yet. SHRM-CP is fully live; SHRM-SCP is on the roadmap based on user demand.
-- **Cancel anytime?** Yes. 7-day trial never charges a card.
+- **Cancel anytime?** Yes. 14-day trial never charges a card.
 
 ### Footer CTA
 
@@ -288,7 +288,7 @@
 >
 > **[Start Free Trial]**
 >
-> *7-day free trial. No credit card. Cancel anytime.*
+> *14-day free trial. No credit card. Cancel anytime.*
 
 ---
 

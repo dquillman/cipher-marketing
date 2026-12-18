@@ -59,7 +59,7 @@ Business Environment went from 8% to 26%. AI, sustainability, and value now show
 
 More answers look reasonable — one is best.
 
-Does your prep teach why? 7-day free trial, no card:
+Does your prep teach why? 14-day free trial, no card:
 ${CTA("the-exam-changed")}
 
 #PMP`,
@@ -75,7 +75,7 @@ At work, speed and confidence win. The exam rewards judgment under PMI's framewo
 
 CipherExam's Exam Lens shows why the best answer wins after every question.
 
-Free 7-day trial:
+Free 14-day trial:
 ${CTA("experience-trap")}
 
 #PMP`,
@@ -141,7 +141,7 @@ If you remember the question, you're testing memory — not readiness.
 
 Exam Lens grades your reasoning, not your recall.
 
-7 days free: ${CTA("score-is-not-readiness")}
+14 days free: ${CTA("score-is-not-readiness")}
 
 #PMP`,
   },

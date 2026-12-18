@@ -33,21 +33,21 @@ export const OG_PMP: OGCardProps = {
   eyebrow: 'CipherExam · PMP',
   headline: 'Practice PMP the way PMI thinks.',
   subhead: 'Bloom’s-classified questions with the PMI Decision Lens explained.',
-  ctaText: 'Free 7-day trial · cipherexam.com/lp/pmp',
+  ctaText: 'Free 14-day trial · cipherexam.com/lp/pmp',
 };
 
 export const OG_SECURITY_PLUS: OGCardProps = {
   eyebrow: 'CipherExam · Security+',
   headline: 'PBQ-native Security+ practice.',
   subhead: 'Drag-drop, topology, CLI items — reasoned through the CIA triad.',
-  ctaText: 'Free 7-day trial · cipherexam.com/lp/security-plus',
+  ctaText: 'Free 14-day trial · cipherexam.com/lp/security-plus',
 };
 
 export const OG_SHRM_CP: OGCardProps = {
   eyebrow: 'CipherExam · SHRM-CP',
   headline: 'SHRM-CP situational questions, decoded.',
   subhead: 'Every right answer tied to the SHRM behavioral competency it tests.',
-  ctaText: 'Free 7-day trial · cipherexam.com/lp/shrm-cp',
+  ctaText: 'Free 14-day trial · cipherexam.com/lp/shrm-cp',
 };
 
 export const OG_STORY: OGCardProps = {

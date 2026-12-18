@@ -30,7 +30,7 @@
 >
 > — Dave, founder of CipherExam
 >
-> (We built CipherExam around this exact lens. Free 7-day trial, no card: cipherexam.com)
+> (We built CipherExam around this exact lens. Free 14-day trial, no card: cipherexam.com)
 
 ### LinkedIn long-form #2 (founder voice, worked question)
 
@@ -55,7 +55,7 @@
 >
 > — Dave
 >
-> (CipherExam builds the lens into every answer explanation. 7-day free trial, no card.)
+> (CipherExam builds the lens into every answer explanation. 14-day free trial, no card.)
 
 ### X/Twitter — hook post
 
@@ -82,7 +82,7 @@
 >
 > The lens isn't process. The lens is *what PMI wants the PM to do.* Those aren't the same.
 >
-> 7-day free trial: cipherexam.com
+> 14-day free trial: cipherexam.com
 
 ### Reddit — r/pmp (value-only, NO link)
 
@@ -118,7 +118,7 @@
 >
 > — Dave, founder of CipherExam
 >
-> (CipherExam's Security+ simulator runs PBQs natively, with the CIA-triad lens built into every explanation. 7-day free trial, no card: cipherexam.com)
+> (CipherExam's Security+ simulator runs PBQs natively, with the CIA-triad lens built into every explanation. 14-day free trial, no card: cipherexam.com)
 
 ### LinkedIn long-form #2 (founder voice, worked PBQ walkthrough)
 
@@ -152,7 +152,7 @@
 >
 > Decode the CIA triad question hiding inside the diagram, and the PBQ becomes 30 seconds.
 >
-> 7-day free trial, no card: cipherexam.com
+> 14-day free trial, no card: cipherexam.com
 
 ### X/Twitter — worked-question post (Exam Lens applied)
 
@@ -203,7 +203,7 @@
 >
 > — Dave, founder of CipherExam
 >
-> (CipherExam's SHRM-CP explanations name the competency on every question. 7-day free trial, no card.)
+> (CipherExam's SHRM-CP explanations name the competency on every question. 14-day free trial, no card.)
 
 ### LinkedIn long-form #2 (founder voice, worked question)
 
