@@ -4,7 +4,7 @@
 >
 > **Built from:** verified facts in the `cipher-exam-context` skill (read 2026-05-11) — 11 live exams, per-exam Decision Lens, Full Mock specs, pricing — plus `MARKETING-PLAN.md` in the `dquillman/cipher` repo. Every assumption I can't verify is tagged `[ASSUMPTION 2026-05-11]`.
 >
-> **Voice mandate:** No "crush / dominate / smash." No "guaranteed pass." No invented scarcity. Pricing is fixed: Starter $0 / Pro $19/mo (yearly saves 17%) / 7-day trial / no credit card. Universal CTA: **Start Free Trial.**
+> **Voice mandate:** No "crush / dominate / smash." No "guaranteed pass." No invented scarcity. Pricing is fixed: Starter $0 / Pro $19/mo (yearly saves 17%) / 14-day trial / no credit card. Universal CTA: **Start Free Trial.**
 
 ---
 

@@ -69,7 +69,7 @@ C. First step: which certification are you studying for?
 
 > Hi {{first_name}},
 >
-> Welcome to CipherExam. You've got a 7-day free trial — no credit card on file, cancel anytime — to use the whole product.
+> Welcome to CipherExam. You've got a 14-day free trial — no credit card on file, cancel anytime — to use the whole product.
 >
 > Before you do anything else, pick the exam you're preparing for. The product is exam-aware: every question, every explanation, every analytics view changes based on which cert you're studying. Picking your exam is what unlocks the rest.
 >

@@ -58,7 +58,7 @@ export const HYBRID_FULL_DEFAULTS: CipherExamHybridFullProps = {
   examPrice: '$425',
   pivotCaption: 'Prepare with CipherExam.',
   outcomeCaption: 'Pass the first time.',
-  endCardLine1: 'Free 7-day trial.',
+  endCardLine1: 'Free 14-day trial.',
   endCardLine2: 'cipherexam.com',
   endCardLine3: 'No credit card required.',
 };

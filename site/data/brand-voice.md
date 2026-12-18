@@ -31,7 +31,7 @@ Extracted from `cipher-exam-context` skill on 2026-05-25. When voice rules chang
 - "Guaranteed pass" / "Pass guaranteed" / "100% pass rate" — legal + credibility risk
 - "Game-changer / revolutionary / unleash / unlock your potential" — generic SaaS-speak
 - Invented urgency or scarcity — no "first 500", no "limited spots", no countdown not tied to a real event
-- Invented pricing — no lifetime tier, no $99 deal, no caps. Real pricing only: Starter $0, Pro $19/mo, yearly saves 17%, 7-day free trial, no credit card.
+- Invented pricing — no lifetime tier, no $99 deal, no caps. Real pricing only: Starter $0, Pro $19/mo, yearly saves 17%, 14-day free trial, no credit card.
 - Named-competitor comparisons in **ads or LP copy** (mentioning them in Reddit value-posts or in the brief itself is fine; ads stay clear-not-clever)
 - Lifted phrases from competitor copy (borrow structure only — see `cipher-exam-context` → "Competitor counter-tactics")
 - First-person exam-taking voice ("when I sat for the PMP…") — Dave didn't, don't fake it
@@ -46,7 +46,7 @@ Extracted from `cipher-exam-context` skill on 2026-05-25. When voice rules chang
 - More than 2 hashtags on LinkedIn, more than 1 on X
 - Stacked superlatives ("incredibly powerful next-gen AI") — pick one or none
 - Em-dashes more than 3 per LinkedIn post / 1 per X post (Dave's voice uses them, but over-use reads as AI)
-- CTA copy other than "Start Free Trial" or "Start your 7-day trial" — variants dilute the universal CTA
+- CTA copy other than "Start Free Trial" or "Start your 14-day trial" — variants dilute the universal CTA
 - Long preambles before the hook — the first line must do work
 
 ---
@@ -54,7 +54,7 @@ Extracted from `cipher-exam-context` skill on 2026-05-25. When voice rules chang
 ## CTA + offer (use verbatim)
 
 - **Universal CTA:** "Start Free Trial"
-- **Trial details:** "7-day free trial. No credit card required. Cancel anytime."
+- **Trial details:** "14-day free trial. No credit card required. Cancel anytime."
 - **Pricing if mentioned:** "$19/month, or $189/year (save 17%)"
 - **Link format on X:** must include `https://` scheme (bare domains break auto-linking — see memory `feedback_x_links_need_https.md`)
 

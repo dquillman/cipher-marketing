@@ -46,7 +46,7 @@ Show ONE real thing — a single PMP question with the Exam Lens explanation + t
 - Listen for "oh, that's different" vs. "ok, so it's a question bank with notes."
 
 ### 10:30 — The offer + price (3 min)
-> "It's $19 a month — free for 7 days, no credit card, cancel anytime. For context, re-sitting the PMP is $575 and boot camps run a few hundred."
+> "It's $19 a month — free for 14 days, no credit card, cancel anytime. For context, re-sitting the PMP is $575 and boot camps run a few hundred."
 Then STOP. Watch the reaction. Then:
 - "Honest gut — too much, too little, about right?"
 - **Score OBJECTION TYPE now.** Price pushback vs relevance pushback vs none.

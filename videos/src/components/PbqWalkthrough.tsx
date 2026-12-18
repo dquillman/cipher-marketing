@@ -262,7 +262,7 @@ export const PbqWalkthrough: React.FC = () => {
             letterSpacing: "0.02em", fontFamily: fontHeading,
           }}>CipherExam</div>
           <div style={{ fontSize: 24, color: theme.accent, marginTop: 6 }}>
-            7-day free trial · cipherexam.com
+            14-day free trial · cipherexam.com
           </div>
         </div>
       </AbsoluteFill>

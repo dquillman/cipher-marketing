@@ -142,7 +142,7 @@ export const AdAllFour: React.FC = () => {
             Start Free Trial
           </div>
           <div style={{ fontFamily: fontHeading, fontSize: 22, letterSpacing: 1, color: theme.fgMuted }}>
-            7-day free trial · no credit card
+            14-day free trial · no credit card
           </div>
         </div>
       </AbsoluteFill>

@@ -255,7 +255,7 @@ Every SHRM-CP question in CipherExam:
 - Surfaces your personal patterns — which competencies you consistently misidentify
 - Builds toward a 134-question Full Mock — same length and pacing as the actual SHRM-CP
 
-**Start your 7-day free trial. No credit card.**
+**Start your 14-day free trial. No credit card.**
 
 → **[cipherexam.com/lp/shrm-cp](https://cipherexam.com/lp/shrm-cp?utm_source=lead-magnet&utm_campaign=shrm-competency-map&utm_content=cta)**
 

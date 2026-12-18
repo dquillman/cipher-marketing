@@ -43,6 +43,6 @@ This kit is everything you need to run that test this week.
 ## Guardrails (from the brand context — do not break)
 
 - **PMP first.** It's priority #1 — clearest message, biggest market. Run the whole test on PMP candidates. Don't dilute across certs.
-- **Real offer only.** Starter $0, Pro $19/mo (or $189/yr, saves 17%), 7-day free trial, no credit card, cancel anytime. No invented lifetime tier, no scarcity caps, no "first 500."
+- **Real offer only.** Starter $0, Pro $19/mo (or $189/yr, saves 17%), 14-day free trial, no credit card, cancel anytime. No invented lifetime tier, no scarcity caps, no "first 500."
 - **No "guaranteed pass."** Legal + credibility risk, and it's the lazy competitor move. Our edge is *reasoning*, not a refund promise.
 - **You did not sit the PMP.** Don't fake first-person exam-taking ("when I sat for it…"). You built the tool; speak as the builder.

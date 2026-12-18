@@ -307,7 +307,7 @@ Every Security+ question in CipherExam:
 - Surfaces your personal "thinking traps" — where you keep falling into Trap 1, 2, or 3
 - Builds toward a 90-question Full Mock with PBQ support — same length and pacing as SY0-701
 
-**Start your 7-day free trial. No credit card.**
+**Start your 14-day free trial. No credit card.**
 
 → **[cipherexam.com/lp/security-plus](https://cipherexam.com/lp/security-plus?utm_source=lead-magnet&utm_campaign=secplus-pbq-walkthroughs&utm_content=cta)**
 
